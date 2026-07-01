@@ -1,52 +1,51 @@
-<h1 align="center">Hi 👋, I'm Mayuresh Atlani</h1>
+<h1 align="center">Mayuresh Atlani</h1>
 
-<h3 align="center">
-Computer Engineering Student | MERN Stack Developer | Building Seemz 🚀
-</h3>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Computer Engineering Student
-- 💻 Passionate about Full Stack Development
-- 🚀 Currently building **Seemz**, a modern MERN Stack Fashion E-Commerce Platform
-- 🌱 Currently learning **React, System Design & Advanced MERN**
-- 🎯 Goal: Become a Software Development Engineer (SDE)
+<p align="center">
+Computer Engineering Student | MERN Stack Developer
+</p>
 
 ---
 
-## 🚀 Current Project
+## About Me
 
-### 🛍️ Seemz
+I am a Computer Engineering student passionate about software development and building scalable web applications.
 
-A premium fashion e-commerce platform built using the MERN Stack.
+Currently, I am focused on learning the MERN Stack while building real-world projects to strengthen my development skills.
 
-### Planned Features
-
-- 🔐 Authentication
-- 👤 User Profile
-- 🛒 Shopping Cart
-- ❤️ Wishlist
-- 📦 Orders
-- 💳 Checkout
-- 👑 Admin Dashboard
-- 📱 Fully Responsive UI
+My current flagship project is **Seemz**, a fashion e-commerce platform built using the MERN Stack.
 
 ---
 
-## 💻 Tech Stack
+## Current Project
 
-### Frontend
+### Seemz
 
-- HTML5
-- CSS3
+A modern full-stack fashion e-commerce platform.
+
+Planned Modules:
+
+- Authentication
+- Products
+- Cart
+- Wishlist
+- Orders
+- User Profile
+- Admin Dashboard
+
+---
+
+## Tech Stack
+
+**Frontend**
+
+- HTML
+- CSS
 - JavaScript
 - React
 - React Router
 - Axios
 
-### Backend
+**Backend**
 
 - Node.js
 - Express.js
@@ -56,49 +55,44 @@ A premium fashion e-commerce platform built using the MERN Stack.
 - bcrypt
 - Nodemailer
 
-### Tools
+**Tools**
 
 - Git
 - GitHub
-- Postman
 - VS Code
+- Postman
 
 ---
 
-## 📈 GitHub Stats
+## Current Focus
+
+- React
+- Advanced MERN
+- System Design
+- Data Structures & Algorithms
+
+---
+
+## GitHub Statistics
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MayurAtlani01&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=MayurAtlani01&show_icons=true&theme=github_dark"/>
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MayurAtlani01&theme=tokyonight" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MayurAtlani01&theme=github-dark"/>
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurAtlani01&layout=compact&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurAtlani01&layout=compact&theme=github_dark"/>
 
 </p>
 
 ---
 
-## 🎯 2026 Goals
+## Contact
 
-- ✅ Master React
-- ✅ Build Seemz
-- ✅ Learn System Design
-- ✅ Crack an SDE Internship
-- ✅ Contribute to Open Source
+GitHub
 
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/MayurAtlani01
-
----
-
-<h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
-</h3>
+https://github.com/MayurAtlani01

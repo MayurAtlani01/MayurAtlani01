@@ -1,18 +1,24 @@
 <h1 align="center">Mayuresh Atlani</h1>
 
 <p align="center">
-Computer Engineering Student | MERN Stack Developer
+B.E. Artificial Intelligence & Data Science Student
+<br>
+Thadomal Shahani Engineering College (TSEC), Mumbai
+</p>
+
+<p align="center">
+Passionate about building scalable web applications and continuously improving my problem-solving skills.
 </p>
 
 ---
 
 ## About Me
 
-I am a Computer Engineering student passionate about software development and building scalable web applications.
+I am an undergraduate student pursuing a Bachelor of Engineering in Artificial Intelligence & Data Science at Thadomal Shahani Engineering College (TSEC), Mumbai.
 
-Currently, I am focused on learning the MERN Stack while building real-world projects to strengthen my development skills.
+I enjoy developing full-stack web applications and continuously expanding my knowledge of modern software development.
 
-My current flagship project is **Seemz**, a fashion e-commerce platform built using the MERN Stack.
+Currently, I am focused on React, the MERN Stack, System Design, and building real-world projects that strengthen my engineering fundamentals.
 
 ---
 
@@ -20,32 +26,37 @@ My current flagship project is **Seemz**, a fashion e-commerce platform built us
 
 ### Seemz
 
-A modern full-stack fashion e-commerce platform.
+Seemz is a modern fashion e-commerce platform being developed using the MERN Stack.
 
-Planned Modules:
+The project includes:
 
 - Authentication
-- Products
-- Cart
+- Product Management
+- Shopping Cart
 - Wishlist
-- Orders
 - User Profile
-- Admin Dashboard
+- Address Management
+- Order Management
+- Admin Panel
 
 ---
 
 ## Tech Stack
 
-**Frontend**
+### Languages
+
+- C
+- JavaScript
+
+### Frontend
 
 - HTML
 - CSS
-- JavaScript
 - React
 - React Router
 - Axios
 
-**Backend**
+### Backend
 
 - Node.js
 - Express.js
@@ -55,7 +66,7 @@ Planned Modules:
 - bcrypt
 - Nodemailer
 
-**Tools**
+### Tools
 
 - Git
 - GitHub
@@ -64,10 +75,10 @@ Planned Modules:
 
 ---
 
-## Current Focus
+## Currently Learning
 
 - React
-- Advanced MERN
+- Advanced MERN Stack
 - System Design
 - Data Structures & Algorithms
 
@@ -77,15 +88,15 @@ Planned Modules:
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MayurAtlani01&show_icons=true&theme=github_dark"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MayurAtlani01&show_icons=true&theme=github_dark&hide_border=true"/>
 
 <br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MayurAtlani01&theme=github-dark"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MayurAtlani01&theme=github-dark&hide_border=true"/>
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurAtlani01&layout=compact&theme=github_dark"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurAtlani01&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
@@ -93,6 +104,6 @@ Planned Modules:
 
 ## Contact
 
-GitHub
-
-https://github.com/MayurAtlani01
+- Email: <a href="mailto:mayuratlani@gmail.com">mayuratlani@gmail.com</a>
+- LinkedIn: <a href="https://www.linkedin.com/in/mayuresh-atlani/">linkedin.com/in/mayuresh-atlani</a>
+- GitHub: <a href="https://github.com/MayurAtlani01">github.com/MayurAtlani01</a>

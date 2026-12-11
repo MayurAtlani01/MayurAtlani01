@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="150" viewBox="0 0 1440 150" role="img" aria-label="Build with intention. Learn continuously. Improve relentlessly.">
+  <defs><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8AF4E2"/><stop offset=".55" stop-color="#48D8F0"/><stop offset="1" stop-color="#B9F36B"/></linearGradient></defs>
+  <rect width="1440" height="150" rx="18" fill="#0B111C"/>
+  <path d="M38 28H1402" stroke="url(#line)" stroke-width="2"/>
+  <text x="52" y="83" fill="#F1F5F9" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="1">BUILD WITH INTENTION.</text>
+  <text x="52" y="114" fill="#91A5BC" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="2">LEARN CONTINUOUSLY. IMPROVE RELENTLESSLY.</text>
+  <text x="1385" y="97" text-anchor="end" fill="#8AF4E2" font-family="Inter,Arial,sans-serif" font-size="13" letter-spacing="2">MAYURESH ATLANI  /  001</text>
+</svg>

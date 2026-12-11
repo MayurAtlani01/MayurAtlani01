@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
+  <title id="title">SEEMZ — Fashion commerce platform</title>
+  <desc id="desc">A minimal editorial project card with a product grid illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1C2440"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9CE7E1"/><stop offset="1" stop-color="#83A9FF"/></linearGradient>
+  </defs>
+  <rect width="760" height="270" rx="20" fill="url(#bg)"/>
+  <path d="M0 222H760" stroke="#B6C6DD" stroke-opacity=".13"/>
+  <text x="38" y="49" fill="#9CE7E1" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="3">PROJECT  /  01</text>
+  <text x="36" y="127" fill="#F5F7FB" font-family="Inter,Arial,sans-serif" font-size="65" font-weight="800" letter-spacing="-2">SEEMZ</text>
+  <text x="40" y="164" fill="#B8C6D9" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="1.7">FASHION COMMERCE PLATFORM</text>
+  <text x="40" y="239" fill="#8FA4BF" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="2">MERN STACK  ·  FULL-STACK DEVELOPMENT</text>
+  <g transform="translate(500 40)">
+    <rect x="0" y="0" width="210" height="178" rx="13" fill="#0C1321" stroke="#9CE7E1" stroke-opacity=".28"/>
+    <rect x="14" y="14" width="182" height="17" rx="5" fill="#202E43"/>
+    <circle cx="24" cy="22.5" r="3" fill="#9CE7E1"/><circle cx="36" cy="22.5" r="3" fill="#83A9FF"/>
+    <rect x="14" y="43" width="55" height="91" rx="7" fill="#263B50"/>
+    <path d="M31 65Q41 53 52 65L58 87L52 93V121H30V93L24 87Z" fill="url(#shine)" fill-opacity=".85"/>
+    <rect x="78" y="43" width="55" height="91" rx="7" fill="#34415D"/>
+    <path d="M91 61H120L125 111H86Z" fill="#A1BCE7" fill-opacity=".88"/>
+    <rect x="142" y="43" width="54" height="91" rx="7" fill="#293B45"/>
+    <path d="M153 64L168 54L185 64L190 112H148Z" fill="#9CE7E1" fill-opacity=".8"/>
+    <rect x="14" y="145" width="82" height="7" rx="3.5" fill="#52647D"/>
+    <rect x="14" y="159" width="126" height="6" rx="3" fill="#34465D"/>
+    <rect x="153" y="145" width="43" height="21" rx="6" fill="#9CE7E1"/>
+    <path d="M163 155H184" stroke="#0C1722" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

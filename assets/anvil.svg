@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title desc">
+  <title id="title">ANVIL — AI learning companion</title>
+  <desc id="desc">A minimal technical project card showing three connected learning modes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1A1B"/><stop offset="1" stop-color="#172B2D"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C6F27B"/><stop offset="1" stop-color="#65E4D1"/></linearGradient>
+  </defs>
+  <rect width="760" height="270" rx="20" fill="url(#bg)"/>
+  <path d="M0 222H760" stroke="#B6D8D0" stroke-opacity=".13"/>
+  <text x="38" y="49" fill="#C6F27B" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="3">PROJECT  /  02</text>
+  <text x="36" y="127" fill="#F5F7FB" font-family="Inter,Arial,sans-serif" font-size="65" font-weight="800" letter-spacing="-2">ANVIL</text>
+  <text x="40" y="164" fill="#C0D3CF" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="1.7">AI-POWERED LEARNING EXTENSION</text>
+  <text x="40" y="239" fill="#8EAFA9" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="2">CHROME EXTENSION  ·  PRODUCT BUILDING</text>
+  <g transform="translate(493 42)">
+    <path d="M35 87H188M111 23V151" stroke="#C6F27B" stroke-opacity=".48" stroke-width="1.5"/>
+    <rect x="0" y="0" width="220" height="174" rx="13" fill="#091313" stroke="#C6F27B" stroke-opacity=".25"/>
+    <rect x="17" y="17" width="186" height="24" rx="6" fill="#1D3533"/>
+    <circle cx="29" cy="29" r="3" fill="#C6F27B"/><circle cx="41" cy="29" r="3" fill="#65E4D1"/>
+    <rect x="16" y="57" width="55" height="87" rx="8" fill="#1D3533" stroke="#65E4D1" stroke-opacity=".55"/>
+    <rect x="83" y="57" width="55" height="87" rx="8" fill="#243B30" stroke="#C6F27B" stroke-opacity=".65"/>
+    <rect x="150" y="57" width="55" height="87" rx="8" fill="#1D3533" stroke="#65E4D1" stroke-opacity=".55"/>
+    <path d="M29 75H58M29 86H52M29 97H58" stroke="#A4C9C1" stroke-width="3" stroke-linecap="round"/>
+    <path d="M96 76H125M96 88H125M96 100H119" stroke="#C6F27B" stroke-width="3" stroke-linecap="round"/>
+    <path d="M163 76H192M163 88H187M163 100H192" stroke="#A4C9C1" stroke-width="3" stroke-linecap="round"/>
+    <text x="43" y="160" text-anchor="middle" fill="#B8D2CC" font-family="Inter,Arial,sans-serif" font-size="8" letter-spacing=".5">READ</text>
+    <text x="110" y="160" text-anchor="middle" fill="#C6F27B" font-family="Inter,Arial,sans-serif" font-size="8" letter-spacing=".5">EXAM</text>
+    <text x="177" y="160" text-anchor="middle" fill="#B8D2CC" font-family="Inter,Arial,sans-serif" font-size="8" letter-spacing=".5">INTERVIEW</text>
+  </g>
+</svg>

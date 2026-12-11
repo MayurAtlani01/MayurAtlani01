@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+  <title id="title">Mayuresh Atlani — Full-stack developer and AI &amp; Data Science student</title>
+  <desc id="desc">A dark technical editorial banner with a luminous cyan and lime geometric system illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D17"/>
+      <stop offset="0.58" stop-color="#10182A"/>
+      <stop offset="1" stop-color="#0B101B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8AF4E2"/>
+      <stop offset="0.52" stop-color="#48D8F0"/>
+      <stop offset="1" stop-color="#B9F36B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17253A" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#111827" stop-opacity=".86"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8EA6C7" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1440" height="430" rx="26" fill="url(#bg)"/>
+  <rect width="1440" height="430" rx="26" fill="url(#grid)"/>
+  <path d="M0 346H1440" stroke="#9CB4D2" stroke-opacity=".14"/>
+  <path d="M0 28H1440" stroke="#9CB4D2" stroke-opacity=".14"/>
+  <rect x="54" y="48" width="7" height="29" rx="3.5" fill="#B9F36B"/>
+  <text x="78" y="69" fill="#9EB2C9" font-family="Inter,Arial,sans-serif" font-size="15" letter-spacing="4">PERSONAL ENGINEERING LOG  /  001</text>
+  <text x="58" y="190" fill="#F4F7FB" font-family="Inter,Arial,sans-serif" font-size="83" font-weight="800" letter-spacing="-4">MAYURESH</text>
+  <text x="58" y="274" fill="#F4F7FB" font-family="Inter,Arial,sans-serif" font-size="83" font-weight="800" letter-spacing="-4">ATLANI<tspan fill="#8AF4E2">.</tspan></text>
+  <text x="64" y="326" fill="#B8C7D9" font-family="Inter,Arial,sans-serif" font-size="20" letter-spacing="1.3">FULL-STACK DEVELOPER IN THE MAKING</text>
+  <text x="64" y="369" fill="#8297B0" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="2.8">AI &amp; DATA SCIENCE  ·  TSEC, MUMBAI</text>
+  <g transform="translate(1005 52)">
+    <circle cx="175" cy="160" r="126" fill="none" stroke="#8AF4E2" stroke-opacity=".13" stroke-width="1.5"/>
+    <circle cx="175" cy="160" r="96" fill="none" stroke="#8AF4E2" stroke-opacity=".24" stroke-width="1.5" stroke-dasharray="4 8"/>
+    <circle cx="175" cy="160" r="62" fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".74"/>
+    <path d="M175 22V298M37 160H313M77 62L273 258M273 62L77 258" stroke="#9DB2CA" stroke-opacity=".18"/>
+    <path d="M175 160L255 81L294 112L255 192Z" fill="#48D8F0" fill-opacity=".13" stroke="#48D8F0" stroke-opacity=".65"/>
+    <path d="M175 160L98 222L60 190L98 129Z" fill="#B9F36B" fill-opacity=".1" stroke="#B9F36B" stroke-opacity=".62"/>
+    <circle cx="175" cy="160" r="13" fill="#B9F36B" filter="url(#glow)"/>
+    <circle cx="255" cy="81" r="5" fill="#8AF4E2" filter="url(#glow)"/>
+    <circle cx="98" cy="222" r="5" fill="#B9F36B" filter="url(#glow)"/>
+    <rect x="306" y="32" width="66" height="28" rx="14" fill="#142438" stroke="#8AF4E2" stroke-opacity=".5"/>
+    <text x="339" y="51" text-anchor="middle" fill="#8AF4E2" font-family="Inter,Arial,sans-serif" font-size="11" letter-spacing="1.5">BUILD</text>
+    <rect x="-12" y="265" width="83" height="28" rx="14" fill="#142438" stroke="#B9F36B" stroke-opacity=".5"/>
+    <text x="29" y="284" text-anchor="middle" fill="#B9F36B" font-family="Inter,Arial,sans-serif" font-size="11" letter-spacing="1.5">LEARN</text>
+  </g>
+  <text x="1367" y="399" text-anchor="end" fill="#60758F" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="2">EST. 2026</text>
+</svg>

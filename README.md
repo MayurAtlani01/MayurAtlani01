@@ -1,109 +1,123 @@
-<h1 align="center">Mayuresh Atlani</h1>
-
-<p align="center">
-B.E. Artificial Intelligence & Data Science Student
-<br>
-Thadomal Shahani Engineering College (TSEC), Mumbai
-</p>
-
-<p align="center">
-Passionate about building scalable web applications and continuously improving my problem-solving skills.
-</p>
-
----
-
-## About Me
-
-I am an undergraduate student pursuing a Bachelor of Engineering in Artificial Intelligence & Data Science at Thadomal Shahani Engineering College (TSEC), Mumbai.
-
-I enjoy developing full-stack web applications and continuously expanding my knowledge of modern software development.
-
-Currently, I am focused on React, the MERN Stack, System Design, and building real-world projects that strengthen my engineering fundamentals.
+<div align="center">
+  <img src="./assets/hero.svg" alt="Mayuresh Atlani — full-stack developer in the making" width="100%" />
+  <br />
+  <a href="https://www.linkedin.com/in/mayuresh-atlani/">LINKEDIN</a>
+  &nbsp; / &nbsp;
+  <a href="mailto:mayuratlani@gmail.com">EMAIL</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/MayurAtlani01">GITHUB</a>
+  <br /><br />
+  <sub>PRODUCT-MINDED ENGINEERING · FULL-STACK DEVELOPMENT · CONTINUOUS LEARNING</sub>
+</div>
 
 ---
 
-## Current Project
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <sub>01 / IDENTITY</sub><br />
+      **AI &amp; DATA SCIENCE**<br />
+      Undergraduate student
+    </td>
+    <td width="33%" valign="top">
+      <sub>02 / BUILDING</sub><br />
+      **WEB PRODUCTS**<br />
+      Frontend to backend
+    </td>
+    <td width="33%" valign="top">
+      <sub>03 / BASE</sub><br />
+      **MUMBAI, INDIA**<br />
+      Thadomal Shahani Engineering College
+    </td>
+  </tr>
+</table>
 
-### Seemz
+## 01 — The person behind the commits
 
-Seemz is a modern fashion e-commerce platform being developed using the MERN Stack.
+I'm **Mayuresh Atlani**, an Artificial Intelligence &amp; Data Science undergraduate at **Thadomal Shahani Engineering College (TSEC), Mumbai**.
 
-The project includes:
+I like turning ideas into useful software. My current work sits around full-stack web development: building interfaces with React, connecting them to backend services, working with databases, and learning how to make the whole system reliable.
 
-- Authentication
-- Product Management
-- Shopping Cart
-- Wishlist
-- User Profile
-- Address Management
-- Order Management
-- Admin Panel
+I care about more than getting a feature to work. I want to understand the decisions behind it — how the data moves, where the edge cases live, and what makes an application maintainable as it grows.
 
----
+```js
+const mayuresh = {
+  focus: ["React", "MERN stack", "Backend engineering"],
+  learning: ["Data Structures & Algorithms", "System Design"],
+  approach: "Understand the system. Build the product. Improve the details."
+};
+```
 
-## Tech Stack
+## 02 — Selected work
 
-### Languages
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/seemz.svg" alt="SEEMZ — fashion commerce platform" width="100%" />
+      <br />
+      <strong>SEEMZ — Fashion e-commerce</strong>
+      <p>A MERN-stack fashion commerce platform in development, with customer shopping flows and an admin experience.</p>
+      <strong>Product areas</strong>
+      <ul>
+        <li>Authentication and user profiles</li>
+        <li>Product management</li>
+        <li>Cart and wishlist</li>
+        <li>Address and order management</li>
+        <li>Admin panel</li>
+      </ul>
+      <sub>REACT · NODE.JS · EXPRESS · MONGODB · MONGOOSE</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/anvil.svg" alt="ANVIL — AI-powered learning extension" width="100%" />
+      <br />
+      <strong>ANVIL — AI learning companion</strong>
+      <p>An AI-powered Chrome extension designed to make learning and preparation more useful while browsing.</p>
+      <strong>Three experiences</strong>
+      <ul>
+        <li>Reading Mode — understand online content</li>
+        <li>Exam Mode — study and revise</li>
+        <li>Interview Mode — practise and prepare</li>
+      </ul>
+      <a href="https://github.com/MayurAtlani01/Anvil">VIEW THE ANVIL REPOSITORY</a>
+    </td>
+  </tr>
+</table>
 
-- C
-- JavaScript
+## 03 — Tools in my workspace
 
-### Frontend
+| AREA | TECHNOLOGIES |
+|:--|:--|
+| **Languages** | C · JavaScript · Java (DSA practice) |
+| **Frontend** | HTML · CSS · React · React Router · Axios |
+| **Backend** | Node.js · Express.js · REST APIs |
+| **Data &amp; auth** | MongoDB · Mongoose · JWT · bcrypt · Nodemailer |
+| **Developer tools** | Git · GitHub · VS Code · Postman |
 
-- HTML
-- CSS
-- React
-- React Router
-- Axios
+## 04 — Current direction
 
-### Backend
+I am actively working on:
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JWT
-- bcrypt
-- Nodemailer
+- Building stronger React and MERN applications with cleaner architecture.
+- Improving problem-solving through Data Structures &amp; Algorithms.
+- Learning System Design and the fundamentals of scalable backend systems.
+- Deepening my understanding of databases and application data flows.
 
-### Tools
+## 05 — Explore
 
-- Git
-- GitHub
-- VS Code
-- Postman
+<div align="center">
+  <a href="https://github.com/MayurAtlani01?tab=repositories">ALL REPOSITORIES</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/MayurAtlani01?tab=overview">CONTRIBUTION ACTIVITY</a>
+  &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/mayuresh-atlani/">CONNECT ON LINKEDIN</a>
+  <br /><br />
+  <sub>For the most current picture of what I'm building, explore the repositories above. I keep this page lightweight and rely on GitHub's own profile activity rather than third-party statistics widgets.</sub>
+  <br /><br />
+  <a href="mailto:mayuratlani@gmail.com">mayuratlani@gmail.com</a>
+</div>
 
----
+<br />
 
-## Currently Learning
-
-- React
-- Advanced MERN Stack
-- System Design
-- Data Structures & Algorithms
-
----
-
-## GitHub Statistics
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=MayurAtlani01&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=MayurAtlani01&theme=github-dark&hide_border=true"/>
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MayurAtlani01&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
----
-
-## Contact
-
-- Email: <a href="mailto:mayuratlani@gmail.com">mayuratlani@gmail.com</a>
-- LinkedIn: <a href="https://www.linkedin.com/in/mayuresh-atlani/">linkedin.com/in/mayuresh-atlani</a>
-- GitHub: <a href="https://github.com/MayurAtlani01">github.com/MayurAtlani01</a>
+<div align="center">
+  <img src="./assets/footer.svg" alt="Build with intention. Learn continuously. Improve relentlessly." width="100%" />
+</div>
